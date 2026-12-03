@@ -101,6 +101,31 @@ label.b{display:inline-flex;align-items:center}
 .cf p{width:100%;margin:0 0 4px;font-size:15px}
 .hint{width:100%;margin:0}
 .sum{width:100%;white-space:pre-wrap;background:var(--soft);padding:12px;border-radius:10px;font-size:14px;color:var(--ink);-webkit-user-select:all;user-select:all;margin:0}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.set{font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:var(--sbg);color:var(--bink);cursor:pointer}
+.bell{color:var(--doing);white-space:nowrap}
+.hint2{font-size:13px;color:var(--mut);margin:8px 0 0}
+.b.sm{min-height:40px;padding:0 12px;font-size:14px;display:inline-flex;align-items:center;text-decoration:none;flex:none}
+.x2{color:var(--late)}
+.al{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.al li{display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:12px;padding:8px 10px}
+.al li.off{opacity:.6}
+.at{flex:1;display:grid}.at b{font-size:15px}.at span{font-size:13px;color:var(--mut)}
+.af{margin-top:10px;border:1px dashed var(--line);border-radius:14px;padding:12px 14px}
+.af label{margin-top:10px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.fa{border:1px solid var(--line);border-radius:14px;padding:4px 14px 12px;margin:16px 0 0}
+.fa legend{font-size:14px;font-weight:600;padding:0 6px}
+.fin{margin-top:22px;padding:14px;border-radius:14px;border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fin p{margin:0;font-size:14px;color:var(--mut)}
+.panel.small{max-width:520px;border-radius:20px 20px 0 0}
+.info.one{grid-template-columns:minmax(0,1fr)}
+.lnk.sm2{font-size:13px;margin-inline-start:auto}
+.alerts{display:grid;gap:8px;margin-top:16px}
+.alert{display:flex;align-items:center;gap:8px;background:#fff1e6;border:1px solid var(--acc);border-radius:14px;padding:10px 12px;color:#10223a}
+.alert>div{flex:1;display:grid}.alert span{font-size:13px;color:#7a3d10}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));width:min(92vw,520px);background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:6;box-shadow:0 8px 24px rgba(16,34,58,.3)}
+.toast .lnk{color:var(--acc);min-height:40px;display:inline-flex;align-items:center}
 </style></head>
 <body><div id="root"></div>
 <script type="application/json" id="state">{"saved": 0, "tasks": [{"id": "s1", "sample": true, "title": "분기 보고서 초안 작성", "cat": "보고서", "pri": "상", "due": "2026-12-05", "memo": "2장 현황 분석과 비교표 포함", "status": "doing", "pct": 60, "created": "2026-11-27T09:00:00+09:00", "started": "2026-11-27T09:30:00+09:00", "finished": null, "logs": [{"t": "2026-11-27T09:00:00+09:00", "pct": 0, "note": "업무 등록"}, {"t": "2026-11-27T09:30:00+09:00", "pct": 0, "note": "업무 시작"}, {"t": "2026-11-28T17:40:00+09:00", "pct": 40, "note": "현황 자료 정리 완료"}, {"t": "2026-12-01T09:20:00+09:00", "pct": 60, "note": "비교표 초안 작성"}]}, {"id": "s2", "sample": true, "title": "회의 발표자료 수정", "cat": "회의", "pri": "중", "due": "2026-11-30", "memo": "", "status": "doing", "pct": 30, "created": "2026-11-26T10:00:00+09:00", "started": "2026-11-26T13:10:00+09:00", "finished": null, "logs": [{"t": "2026-11-26T10:00:00+09:00", "pct": 0, "note": "업무 등록"}, {"t": "2026-11-26T13:10:00+09:00", "pct": 0, "note": "업무 시작"}, {"t": "2026-11-27T16:00:00+09:00", "pct": 30, "note": "1~5쪽 수정, 그림 교체 남음"}]}, {"id": "s3", "sample": true, "title": "검토 의견서 작성", "cat": "검토", "pri": "중", "due": "2026-12-10", "memo": "관련 부서 의견 취합 후 작성", "status": "todo", "pct": 0, "created": "2026-11-30T15:00:00+09:00", "started": null, "finished": null, "logs": [{"t": "2026-11-30T15:00:00+09:00", "pct": 0, "note": "업무 등록"}]}, {"id": "s4", "sample": true, "title": "출장 결과보고서 제출", "cat": "행정", "pri": "하", "due": "2026-11-28", "memo": "", "status": "done", "pct": 100, "created": "2026-11-25T09:00:00+09:00", "started": "2026-11-27T14:00:00+09:00", "finished": "2026-11-28T11:20:00+09:00", "logs": [{"t": "2026-11-25T09:00:00+09:00", "pct": 0, "note": "업무 등록"}, {"t": "2026-11-27T14:00:00+09:00", "pct": 0, "note": "업무 시작"}, {"t": "2026-11-28T11:20:00+09:00", "pct": 100, "note": "완료 처리"}]}]}</script>
@@ -111,8 +136,11 @@ const LKEY='upmu-note-v1';
 let S,canStore=true;
 try{S=JSON.parse($('#state').textContent)}catch(e){S={saved:0,tasks:[]}}
 try{const L=JSON.parse(localStorage.getItem(LKEY)||'null');if(L&&Array.isArray(L.tasks))S=L}catch(e){canStore=false}
-const ui={f:'active',q:'',sheet:null,id:null,del:false,focus:false,sum:false};
+S.settings=Object.assign({defOn:true,defDays:1,defTime:'09:00'},S.settings||{});
+S.tasks.forEach(t=>{t.alarms=t.alarms||[];t.logs=t.logs||[]});
+const ui={f:'active',q:'',sheet:null,id:null,del:false,focus:false,sum:false,confirm:null,undo:null,custom:false};
 let status=canStore?'이 휴대폰에 자동 저장됩니다':'저장소를 쓸 수 없어요 — 사생활 보호 모드인지 확인해 주세요';
+let lastPaint=0,undoTimer=null,bgSync='확인 중';
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -122,13 +150,20 @@ const today=()=>ymd(new Date());
 const now=()=>new Date().toISOString();
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const fmt=t=>{if(!t)return '';const d=new Date(t);return (d.getMonth()+1)+'/'+d.getDate()+' '+pad(d.getHours())+':'+pad(d.getMinutes())};
+const WD='일월화수목금토';
+const localInput=d=>ymd(d)+'T'+pad(d.getHours())+':'+pad(d.getMinutes());
+const fmtAt=s=>{const d=new Date(s);return (d.getMonth()+1)+'/'+d.getDate()+'('+WD[d.getDay()]+') '+pad(d.getHours())+':'+pad(d.getMinutes())};
 const dur=(a,b)=>{const m=Math.max(0,Math.round((new Date(b)-new Date(a))/60000));if(m<60)return m+'분';const h=Math.floor(m/60);if(h<24)return h+'시간 '+(m%60)+'분';return Math.floor(h/24)+'일 '+(h%24)+'시간'};
 const dday=s=>{if(!s)return null;return Math.round((new Date(s+'T00:00:00')-new Date(today()+'T00:00:00'))/864e5)};
+const alarmAt=(due,days,time)=>{const d=new Date(due+'T'+(time||'09:00'));d.setDate(d.getDate()-days);return localInput(d)};
+const ruleLabel=r=>(r.days===0?'마감 당일':'마감 '+r.days+'일 전')+' '+r.time;
+const DAYS=[[0,'마감 당일'],[1,'1일 전'],[2,'2일 전'],[3,'3일 전'],[5,'5일 전'],[7,'7일 전']];
 const ST={todo:'대기',doing:'진행 중',done:'완료'};
 const PC={'상':'ph','중':'pm','하':'pl'};
 const F=[['active','할 일'],['doing','진행 중'],['todo','대기'],['done','완료'],['all','전체']];
 const byId=id=>S.tasks.find(t=>t.id===id);
-const btn=(a,l)=>`<button type="button" class="b b-${a}" data-act="${a}">${l}</button>`;
+const btn=(a,l,c)=>`<button type="button" class="b b-${c||a}" data-act="${a}">${l}</button>`;
+const nextAlarm=t=>t.alarms.filter(a=>!a.fired&&new Date(a.at)>new Date()).sort((x,y)=>new Date(x.at)-new Date(y.at))[0];
 
 function dueHtml(t){
   if(t.status==='done'||!t.due)return t.due?` · 기한 ${esc(t.due.slice(5).replace('-','/'))}`:'';
@@ -146,26 +181,43 @@ function stats(){
 function list(){
   const q=ui.q.trim().toLowerCase();
   let a=S.tasks.filter(t=>ui.f==='all'||(ui.f==='active'?t.status!=='done':ui.f==='late'?(t.status!=='done'&&dday(t.due)<0):ui.f==='donetoday'?(t.status==='done'&&t.finished&&ymd(new Date(t.finished))===today()):t.status===ui.f));
-  if(q)a=a.filter(t=>[t.title,t.cat,t.memo,...(t.logs||[]).map(l=>l.note)].join(' ').toLowerCase().includes(q));
+  if(q)a=a.filter(t=>[t.title,t.cat,t.memo,...t.logs.map(l=>l.note)].join(' ').toLowerCase().includes(q));
   const r={doing:0,todo:1,done:2};
   return a.sort((x,y)=>r[x.status]-r[y.status]||(x.status==='done'?new Date(y.finished)-new Date(x.finished):(x.due||'9999').localeCompare(y.due||'9999')));
 }
 function card(t){
-  const last=(t.logs||[]).slice(-1)[0],p=+t.pct||0;
+  const last=t.logs.slice(-1)[0],p=+t.pct||0,na=t.status!=='done'&&nextAlarm(t);
   return `<article class="card s-${t.status}" data-act="open" data-id="${esc(t.id)}">
 <div class="r1">${t.cat?`<span class="tag">${esc(t.cat)}</span>`:''}<span class="pri ${PC[t.pri]||'pm'}">우선 ${esc(t.pri||'중')}</span><span class="st">${ST[t.status]}</span></div>
 <h3>${esc(t.title)}</h3>
 <div class="bar"><i style="width:${p}%"></i></div>
-<div class="meta"><b>${p}%</b>${t.started&&t.status!=='done'?` · 시작 ${fmt(t.started)}`:''}${t.status==='done'&&t.finished?` · 완료 ${fmt(t.finished)}`:''}${dueHtml(t)}</div>
+<div class="meta"><b>${p}%</b>${t.started&&t.status!=='done'?` · 시작 ${fmt(t.started)}`:''}${t.status==='done'&&t.finished?` · 완료 ${fmt(t.finished)}`:''}${dueHtml(t)}${na?` · <span class="bell">알림 ${fmtAt(na.at)}</span>`:''}</div>
 ${last&&last.note?`<p class="last">${esc(last.note)}</p>`:''}
-<div class="acts">${t.status==='todo'?btn('start','시작'):''}${t.status!=='done'?btn('log','진행 기록')+btn('done','완료'):btn('reopen','다시 열기')}</div></article>`;
+<div class="acts">${t.status==='todo'?btn('start','업무 시작'):''}${t.status!=='done'?btn('log','진행 기록'):btn('reopen','다시 열기')}</div></article>`;
+}
+function alarmSection(t){
+  const nowD=new Date();
+  const items=t.alarms.slice().sort((x,y)=>new Date(x.at)-new Date(y.at)).map(a=>{
+    const past=new Date(a.at)<=nowD;
+    const s=a.fired?'알림 보냄':past?'시간 지남':'예정';
+    return `<li class="${a.fired||past?'off':''}"><div class="at"><b>${fmtAt(a.at)}</b><span>${a.rule?ruleLabel(a.rule):'직접 지정'} · ${s}</span></div>
+<a class="b sm" href="${esc(gcal(t,a))}" target="_blank" rel="noopener">캘린더</a><button type="button" class="b sm x2" data-act="delAlarm" data-a="${esc(a.id)}" aria-label="이 알림 삭제">✕</button></li>`}).join('');
+  const dt=S.settings.defTime;
+  return `<h4>알림 ${t.alarms.length}개</h4>${items?`<ul class="al">${items}</ul>`:'<p class="hint2">설정된 알림이 없어요.</p>'}
+<form id="af" class="af">
+<div class="seg" role="group" aria-label="알림 방식"><button type="button" class="chip${ui.custom?'':' on'}" data-act="amode" data-m="due" aria-pressed="${!ui.custom}">마감 기준</button><button type="button" class="chip${ui.custom?' on':''}" data-act="amode" data-m="custom" aria-pressed="${ui.custom}">날짜·시각 직접</button></div>
+${ui.custom?`<label for="a-at">알림 날짜·시각</label><input id="a-at" name="at" type="datetime-local" required value="${localInput(new Date(Date.now()+36e5))}">`
+:(t.due?`<div class="two"><div><label for="a-days">언제</label><select id="a-days" name="days">${DAYS.map(([d,l])=>`<option value="${d}"${d===S.settings.defDays?' selected':''}>${l}</option>`).join('')}</select></div><div><label for="a-time">시각</label><input id="a-time" name="time" type="time" required value="${esc(dt)}"></div></div>`
+:'<p class="hint2">마감일이 없어서 마감 기준 알림을 만들 수 없어요. 편집에서 마감일을 넣거나 「날짜·시각 직접」을 쓰세요.</p>')}
+${ui.custom||t.due?'<button class="b b-main">알림 추가</button>':''}</form>
+<p class="hint2">「캘린더」를 누르면 구글 캘린더에 같은 시각 일정이 만들어져요. 앱이 꺼져 있어도 확실히 알림을 받으려면 함께 등록해 두세요.</p>`;
 }
 function detail(t){
-  const logs=(t.logs||[]).slice().reverse().map(l=>`<li><time>${fmt(l.t)}</time><span class="lp">${+l.pct||0}%</span><p>${esc(l.note)}</p></li>`).join('');
+  const logs=t.logs.slice().reverse().map(l=>`<li><time>${fmt(l.t)}</time><span class="lp">${+l.pct||0}%</span><p>${esc(l.note)}</p></li>`).join('');
   return `<div class="panel" data-id="${esc(t.id)}" role="dialog" aria-modal="true" aria-label="업무 상세">
 <div class="ph"><span class="st s-${t.status}">${ST[t.status]}</span><button type="button" class="x" data-act="close" aria-label="닫기">✕</button></div>
 <h2>${esc(t.title)}</h2>
-<div class="r1">${t.cat?`<span class="tag">${esc(t.cat)}</span>`:''}<span class="pri ${PC[t.pri]||'pm'}">우선 ${esc(t.pri||'중')}</span></div>
+<div class="r1">${t.cat?`<span class="tag">${esc(t.cat)}</span>`:''}<span class="pri ${PC[t.pri]||'pm'}">우선 ${esc(t.pri||'중')}</span><button type="button" class="lnk sm2" data-act="edit">내용 편집</button></div>
 <dl class="info"><div><dt>진행률</dt><dd>${+t.pct||0}%</dd></div><div><dt>기한</dt><dd>${t.due?esc(t.due)+dueHtml(t).replace(/^ · /,'<br>'):'—'}</dd></div>
 <div><dt>시작</dt><dd>${fmt(t.started)||'—'}</dd></div><div><dt>완료</dt><dd>${fmt(t.finished)||'—'}</dd></div>
 <div><dt>${t.status==='done'?'소요 시간':'경과 시간'}</dt><dd>${t.started?dur(t.started,t.finished||now()):'—'}</dd></div><div><dt>등록</dt><dd>${fmt(t.created)}</dd></div></dl>
@@ -173,56 +225,96 @@ ${t.memo?`<p class="memo">${esc(t.memo)}</p>`:''}
 ${t.status!=='done'?`<form id="lf" class="lf"><label for="pct">진행률<output id="pv">${+t.pct||0}%</output></label>
 <input id="pct" name="pct" type="range" min="0" max="100" step="5" value="${+t.pct||0}">
 <label for="note">진행 내용</label><textarea id="note" name="note" rows="3" placeholder="오늘 한 일, 남은 일, 이슈 등"></textarea>
-<button class="b b-main">진행 기록 추가</button></form>`:''}
-<h4>진행 기록 ${(t.logs||[]).length}건</h4><ol class="tl">${logs}</ol>
-<div class="pa">${t.status==='todo'?btn('start','업무 시작'):''}${t.status==='doing'?btn('done','완료 처리'):''}${t.status==='done'?btn('reopen','다시 열기'):''}${btn('edit','편집')}<button type="button" class="b b-del" data-act="del">${ui.del?'한 번 더 누르면 삭제':'삭제'}</button></div></div>`;
+<button class="b b-main">진행 상황 저장</button><p class="hint2">저장해도 업무는 완료 처리되지 않아요. 진행률 100%도 마찬가지예요.</p></form>`:''}
+${t.status!=='done'?alarmSection(t):''}
+<h4>진행 기록 ${t.logs.length}건</h4><ol class="tl">${logs}</ol>
+<div class="pa">${btn('edit','내용 편집')}${t.status==='todo'?btn('start','업무 시작'):''}${t.status==='done'?btn('reopen','다시 열기'):''}<button type="button" class="b b-del" data-act="del">${ui.del?'한 번 더 누르면 삭제':'삭제'}</button></div>
+${t.status!=='done'?`<div class="fin"><p>업무가 모두 끝났나요?</p>${btn('askDone','업무 완료 처리','done')}</div>`:''}</div>`;
 }
 function form(t){
-  const v=t||{},cats=[...new Set(S.tasks.map(x=>x.cat).filter(Boolean))];
+  const v=t||{},cats=[...new Set(S.tasks.map(x=>x.cat).filter(Boolean))],st=S.settings;
+  const has=t&&t.alarms.some(a=>a.rule);
   return `<div class="panel" role="dialog" aria-modal="true" aria-label="${t?'업무 편집':'새 업무 등록'}">
 <div class="ph"><h2>${t?'업무 편집':'새 업무 등록'}</h2><button type="button" class="x" data-act="${t?'back':'close'}" aria-label="닫기">✕</button></div>
-<form id="tf"><label for="f-title">업무명</label><input id="f-title" name="title" required maxlength="140" value="${esc(v.title)}" placeholder="예: 기술기준 개정안 검토">
+<form id="tf"><label for="f-title">업무명</label><input id="f-title" name="title" required maxlength="140" value="${esc(v.title)}" placeholder="예: 기술기준 개정안 검토" enterkeyhint="next">
 <div class="two"><div><label for="f-cat">분류(과제)</label><input id="f-cat" name="cat" list="cats" maxlength="40" value="${esc(v.cat)}" placeholder="예: 보고서"><datalist id="cats">${cats.map(c=>`<option value="${esc(c)}">`).join('')}</datalist></div>
 <div><label for="f-pri">우선순위</label><select id="f-pri" name="pri">${['상','중','하'].map(p=>`<option${(v.pri||'중')===p?' selected':''}>${p}</option>`).join('')}</select></div></div>
 <label for="f-due">마감일</label><input id="f-due" name="due" type="date" value="${esc(v.due)}">
+<fieldset class="fa"><legend>마감 알림</legend>
+${has?`<p class="hint2">마감 기준 알림이 있어요. 마감일을 바꾸면 알림 시각도 함께 바뀌어요.</p>`:''}
+<label class="ck"><input type="checkbox" name="aon"${!t&&st.defOn&&!has?' checked':''}> ${has?'알림 하나 더 추가':'마감 전에 알림 받기'}</label>
+<div class="two"><div><label for="f-ad">언제</label><select id="f-ad" name="adays">${DAYS.map(([d,l])=>`<option value="${d}"${d===st.defDays?' selected':''}>${l}</option>`).join('')}</select></div>
+<div><label for="f-at">시각</label><input id="f-at" name="atime" type="time" value="${esc(st.defTime)}"></div></div>
+<p class="hint2">마감일을 넣어야 알림이 만들어져요. 다른 시각의 알림은 저장 후 상세 화면에서 더 추가할 수 있어요.</p></fieldset>
 <label for="f-memo">메모</label><textarea id="f-memo" name="memo" rows="3" placeholder="업무 범위, 참고사항">${esc(v.memo)}</textarea>
 ${t?'':'<label class="ck"><input type="checkbox" name="go"> 등록하면서 바로 시작</label>'}
-<button class="b b-main">${t?'저장':'등록'}</button></form></div>`;
+<button class="b b-main">${t?'변경 내용 저장':'업무 등록'}</button></form></div>`;
+}
+function settings(){
+  const st=S.settings,perm=('Notification' in window)?Notification.permission:'unsupported';
+  const pm={granted:'허용됨',denied:'차단됨',default:'아직 묻지 않음',unsupported:'이 브라우저는 알림을 지원하지 않아요'}[perm];
+  return `<div class="panel" role="dialog" aria-modal="true" aria-label="알림 설정">
+<div class="ph"><h2>알림 설정</h2><button type="button" class="x" data-act="close" aria-label="닫기">✕</button></div>
+<dl class="info one"><div><dt>휴대폰 알림 권한</dt><dd>${pm}</dd></div><div><dt>앱이 꺼져 있을 때 확인</dt><dd>${esc(bgSync)}</dd></div></dl>
+${perm==='default'?btn('perm','알림 허용하기','main'):''}
+${perm==='denied'?'<p class="hint2">Chrome에서 이 사이트의 알림이 차단되어 있어요. 앱 정보(앱 아이콘 길게 누르기 → ⓘ) → 알림에서 허용해 주세요.</p>':''}
+${perm==='granted'?btn('test','테스트 알림 보내기'):''}
+<form id="sf"><h4>새 업무의 기본 알림</h4>
+<label class="ck"><input type="checkbox" name="defOn"${st.defOn?' checked':''}> 새 업무를 등록할 때 마감 알림을 기본으로 켜기</label>
+<div class="two"><div><label for="s-d">언제</label><select id="s-d" name="defDays">${DAYS.map(([d,l])=>`<option value="${d}"${d===st.defDays?' selected':''}>${l}</option>`).join('')}</select></div>
+<div><label for="s-t">시각</label><input id="s-t" name="defTime" type="time" required value="${esc(st.defTime)}"></div></div>
+<button class="b b-main">설정 저장</button></form>
+<h4>알림이 오는 방식</h4>
+<p class="hint2">앱을 열어 두었거나 최근에 연 경우에는 정한 시각에 휴대폰 알림이 와요. 앱을 오래 열지 않으면 안드로이드가 백그라운드 확인을 몇 시간 단위로 늦출 수 있어요. 시각이 중요한 알림은 업무 상세 화면의 「캘린더」 버튼으로 구글 캘린더에도 등록해 두세요.</p></div>`;
+}
+function confirmBox(){
+  const t=byId(ui.confirm);if(!t)return '';
+  return `<div class="ov" data-act="overlay"><div class="panel small" data-id="${esc(t.id)}" role="alertdialog" aria-modal="true" aria-label="완료 확인">
+<h2>이 업무를 완료 처리할까요?</h2><p class="memo">「${esc(t.title)}」<br>완료 시각이 지금(${fmt(now())})으로 기록되고, 진행률은 100%가 되며, 남은 알림은 울리지 않아요.</p>
+<div class="pa">${btn('doDone','완료 처리','done')}${btn('cancelDone','취소')}</div></div></div>`;
 }
 function sheetHtml(){
+  if(ui.confirm)return confirmBox();
   if(ui.sheet==='form')return `<div class="ov" data-act="overlay">${form(ui.id?byId(ui.id):null)}</div>`;
+  if(ui.sheet==='settings')return `<div class="ov" data-act="overlay">${settings()}</div>`;
   if(ui.sheet==='detail'){const t=byId(ui.id);if(t)return `<div class="ov" data-act="overlay">${detail(t)}</div>`}
   return '';
+}
+function alertsHtml(){
+  const a=[];S.tasks.forEach(t=>t.alarms.forEach(x=>{if(x.fired&&!x.ack&&t.status!=='done')a.push([t,x])}));
+  if(!a.length)return '';
+  return `<section class="alerts" aria-label="울린 알림">${a.map(([t,x])=>`<div class="alert" data-id="${esc(t.id)}"><div><b>${esc(t.title)}</b><span>${fmtAt(x.at)} 알림 · ${t.due?'마감 '+esc(t.due):'마감일 없음'} · ${+t.pct||0}%</span></div><button type="button" class="b sm" data-act="open">열기</button><button type="button" class="b sm" data-act="ack" data-a="${esc(x.id)}">확인</button></div>`).join('')}</section>`;
 }
 function summary(){
   const td=today(),a=S.tasks,L=[`[업무 현황] ${td}`];
   const g=(h,arr,f)=>{if(arr.length){L.push('',h);arr.forEach(t=>L.push('- '+f(t)))}};
-  g('■ 진행 중',a.filter(t=>t.status==='doing'),t=>`${t.title} (${+t.pct||0}%)${t.due?' · 마감 '+t.due:''}${(t.logs||[]).length?' · '+t.logs[t.logs.length-1].note:''}`);
+  g('■ 진행 중',a.filter(t=>t.status==='doing'),t=>`${t.title} (${+t.pct||0}%)${t.due?' · 마감 '+t.due:''}${t.logs.length?' · '+t.logs[t.logs.length-1].note:''}`);
   g('■ 오늘 완료',a.filter(t=>t.status==='done'&&t.finished&&ymd(new Date(t.finished))===td),t=>t.title+(t.started?` (소요 ${dur(t.started,t.finished)})`:''));
   g('■ 대기',a.filter(t=>t.status==='todo'),t=>t.title+(t.due?' · 마감 '+t.due:''));
   return L.join('\n');
 }
 function paintList(){
   const el=$('#list');if(!el)return;const a=list();
-  el.innerHTML=a.length?a.map(card).join(''):`<div class="empty"><p>${ui.q?'검색 결과가 없어요.':'이 보기에는 업무가 없어요.'}</p>${ui.q?'':btn('main','업무 등록하기').replace('data-act="main"','data-act="new"')}</div>`;
+  el.innerHTML=a.length?a.map(card).join(''):`<div class="empty"><p>${ui.q?'검색 결과가 없어요.':'이 보기에는 업무가 없어요.'}</p>${ui.q?'':btn('new','업무 등록하기','main')}</div>`;
 }
 function paint(){
   const s=stats(),d=new Date();
   const vh={late:'기한이 지난 업무',donetoday:'오늘 완료한 업무'}[ui.f];
-  root.innerHTML=`<header class="band"><div class="wrap"><p class="date">${d.getFullYear()}년 ${d.getMonth()+1}월 ${d.getDate()}일 (${'일월화수목금토'[d.getDay()]})</p><h1>업무 진행 노트</h1>
+  root.innerHTML=`<header class="band"><div class="wrap"><div class="hd"><p class="date">${d.getFullYear()}년 ${d.getMonth()+1}월 ${d.getDate()}일 (${WD[d.getDay()]})</p><button type="button" class="set" data-act="settings">알림 설정</button></div><h1>업무 진행 노트</h1>
 <div class="stats">${[['진행 중',s.doing,'doing'],['대기',s.todo,'todo'],['기한 지남',s.late,'late'],['오늘 완료',s.dt,'donetoday']].map(([l,n,k])=>`<button type="button" class="stat k-${k}" data-act="filter" data-f="${k}"><b>${n}</b><span>${l}</span></button>`).join('')}</div></div></header>
-<main class="wrap"><nav class="chips" aria-label="보기 선택">${F.map(([k,l])=>`<button type="button" class="chip${ui.f===k?' on':''}" data-act="filter" data-f="${k}" aria-pressed="${ui.f===k}">${l}</button>`).join('')}</nav>
+<main class="wrap">${alertsHtml()}<nav class="chips" aria-label="보기 선택">${F.map(([k,l])=>`<button type="button" class="chip${ui.f===k?' on':''}" data-act="filter" data-f="${k}" aria-pressed="${ui.f===k}">${l}</button>`).join('')}</nav>
 <input id="q" type="search" placeholder="업무명·분류·기록 검색" value="${esc(ui.q)}" aria-label="업무 검색">
 ${vh?`<p class="vh">${vh}만 보는 중 · <button type="button" class="lnk" data-act="filter" data-f="active">전체 할 일 보기</button></p>`:''}
 ${S.tasks.some(t=>t.sample)?`<p class="note">지금 보이는 업무는 예시예요. <button type="button" class="lnk" data-act="clearSamples">예시 모두 지우기</button></p>`:''}
 <section id="list" aria-live="polite"></section>
 <footer class="foot"><button type="button" class="b" data-act="copy">오늘 업무 요약 복사</button><span id="sv">${esc(status)}</span>${ui.sum?`<pre class="sum">${esc(summary())}</pre>`:''}
 <div class="bk"><button type="button" class="b" data-act="backup">백업 내보내기</button><label class="b" for="rf">백업 불러오기</label><input id="rf" type="file" accept="application/json,.json" hidden></div>
-${ui.confirmRestore?`<div class="cf"><p>백업 파일의 업무 ${ui.pendingRestore.tasks.length}건으로 지금 데이터를 바꿀까요? 현재 업무 ${S.tasks.length}건은 사라져요.</p>${btn('main','바꾸기').replace('data-act="main"','data-act="doRestore"')}${btn('cancel','취소').replace('data-act="cancel"','data-act="cancelRestore"')}</div>`:''}
+${ui.confirmRestore?`<div class="cf"><p>백업 파일의 업무 ${ui.pendingRestore.tasks.length}건으로 지금 데이터를 바꿀까요? 현재 업무 ${S.tasks.length}건은 사라져요.</p>${btn('doRestore','바꾸기','main')}${btn('cancelRestore','취소')}</div>`:''}
 <p class="hint">데이터는 이 휴대폰 안에만 저장돼요. 기기를 바꾸거나 앱을 지우기 전에 백업을 내보내 두세요.</p></footer></main>
-<button type="button" class="fab" data-act="new">＋ 업무 등록</button>${sheetHtml()}`;
+${ui.undo?`<div class="toast" role="status"><span>「${esc((byId(ui.undo.id)||{}).title||'')}」 완료 처리됨</span><button type="button" class="lnk" data-act="undo">되돌리기</button></div>`:`<button type="button" class="fab" data-act="new">＋ 업무 등록</button>`}${sheetHtml()}`;
   paintList();
-  document.body.classList.toggle('lock',!!ui.sheet);
+  document.body.classList.toggle('lock',!!(ui.sheet||ui.confirm));
+  lastPaint=performance.now();
   if(ui.sheet==='form'&&!ui.id){const i=$('#f-title');if(i)i.focus()}
   if(ui.focus){ui.focus=false;const n=$('#note');if(n){n.focus();n.scrollIntoView({block:'center'})}}
 }
@@ -231,50 +323,117 @@ function save(){
   S.saved=Date.now();
   try{localStorage.setItem(LKEY,JSON.stringify(S));setStatus('저장됨 '+fmt(now()).split(' ')[1])}
   catch(e){setStatus('저장 실패 — 저장 공간이나 사생활 보호 모드를 확인해 주세요')}
+  syncCache();
+}
+/* ── 알림 ── */
+const dataUrl=n=>new URL(n,location.href).href;
+async function syncCache(){
+  try{if(!('caches' in window))return;const c=await caches.open('upmu-data');
+    const list=[];S.tasks.forEach(t=>{if(t.status==='done')return;t.alarms.forEach(a=>{if(!a.fired)list.push({key:t.id+':'+a.id,ms:new Date(a.at).getTime(),title:'업무 알림: '+t.title,body:alarmBody(t)})})});
+    await c.put(dataUrl('__alarms'),new Response(JSON.stringify(list),{headers:{'Content-Type':'application/json'}}));
+  }catch(e){}
+}
+async function readFired(){
+  try{if(!('caches' in window))return;const c=await caches.open('upmu-data');const r=await c.match(dataUrl('__fired'));if(!r)return;
+    const fired=await r.json();let ch=false;
+    S.tasks.forEach(t=>t.alarms.forEach(a=>{if(!a.fired&&fired.includes(t.id+':'+a.id)){a.fired=true;a.ack=false;ch=true}}));
+    if(ch){save();paint()}
+  }catch(e){}
+}
+function alarmBody(t){const d=dday(t.due);return (t.due?(d<0?`기한 ${-d}일 지남`:d===0?'오늘 마감':`마감 D-${d} (${t.due})`):'마감일 없음')+` · 진행률 ${+t.pct||0}%`}
+async function notify(title,body,tag){
+  try{
+    if(!('Notification' in window)||Notification.permission!=='granted')return false;
+    const reg=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();
+    const o={body,tag,icon:'icon-192.png',badge:'icon-192.png',vibrate:[200,100,200],renotify:true,requireInteraction:true};
+    if(reg){await reg.showNotification(title,o);return true}
+    new Notification(title,o);return true;
+  }catch(e){return false}
+}
+function checkAlarms(){
+  const n=Date.now();let ch=false;
+  S.tasks.forEach(t=>{if(t.status==='done')return;t.alarms.forEach(a=>{
+    if(!a.fired&&new Date(a.at).getTime()<=n){a.fired=true;a.ack=false;ch=true;
+      if(n-new Date(a.at).getTime()<3*864e5)notify('업무 알림: '+t.title,alarmBody(t),t.id+':'+a.id);
+      try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}
+  })});
+  if(ch){save();if(!ui.sheet&&!ui.confirm)paint()}
+}
+async function setupBg(){
+  try{
+    if(!('serviceWorker' in navigator)){bgSync='지원하지 않음';return}
+    const reg=await navigator.serviceWorker.ready;
+    if(!('periodicSync' in reg)){bgSync='이 브라우저에서는 지원하지 않음 (앱을 열 때 확인)';return}
+    const p=await navigator.permissions.query({name:'periodic-background-sync'});
+    if(p.state!=='granted'){bgSync='사용 불가 — 홈 화면에 설치한 앱에서만 켜져요';return}
+    await reg.periodicSync.register('upmu-alarm',{minInterval:60*60*1000});
+    bgSync='켜짐 (안드로이드가 정하는 간격으로 확인)';
+  }catch(e){bgSync='사용 불가 (앱을 열 때 확인)'}
+}
+function gcal(t,a){
+  const s=new Date(a.at),e=new Date(s.getTime()+30*60000);
+  const f=d=>ymd(d).replace(/-/g,'')+'T'+pad(d.getHours())+pad(d.getMinutes())+'00';
+  const tz=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||'Asia/Seoul'}catch(x){return 'Asia/Seoul'}})();
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('[업무] '+t.title)+'&dates='+f(s)+'/'+f(e)+'&ctz='+encodeURIComponent(tz)+'&details='+encodeURIComponent((t.due?'마감: '+t.due+'\n':'')+(t.memo?t.memo+'\n':'')+'업무 진행 노트 알림');
+}
+function applyDueAlarm(t,d){
+  if(d.get('aon')&&t.due){const r={days:+d.get('adays')||0,time:String(d.get('atime')||S.settings.defTime)};
+    const at=alarmAt(t.due,r.days,r.time);if(!t.alarms.some(a=>a.at===at))t.alarms.push({id:uid(),at,rule:r,fired:new Date(at)<=new Date(),ack:true})}
+}
+/* ── 기타 ── */
+const addLog=(t,note)=>{t.logs.push({t:now(),pct:+t.pct||0,note})};
+function start(t){t.status='doing';t.started=now();addLog(t,'업무 시작')}
+async function copy(el){
+  try{await navigator.clipboard.writeText(summary());el.textContent='복사됨 ✓';setTimeout(()=>{el.textContent='오늘 업무 요약 복사'},1800)}
+  catch(e){ui.sum=true;paint()}
 }
 function backup(){
   const blob=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});
-  const name='업무노트_백업_'+today()+'.json',file=new File([blob],name,{type:'application/json'});
-  if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).catch(()=>{});return}
+  const name='업무노트_백업_'+today()+'.json';
+  try{const file=new File([blob],name,{type:'application/json'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).catch(()=>{});return}}catch(e){}
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
   setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
 }
 function restore(file){
   const r=new FileReader();
-  r.onload=()=>{try{const L=JSON.parse(r.result);if(!L||!Array.isArray(L.tasks))throw 0;
-    if(!ui.confirmRestore){ui.pendingRestore=L;ui.confirmRestore=true;paint();return}
-  }catch(e){setStatus('백업 파일을 읽을 수 없어요');}};
+  r.onload=()=>{try{const L=JSON.parse(r.result);if(!L||!Array.isArray(L.tasks))throw 0;ui.pendingRestore=L;ui.confirmRestore=true;paint()}catch(e){setStatus('백업 파일을 읽을 수 없어요')}};
   r.readAsText(file);
 }
-const addLog=(t,note)=>{(t.logs=t.logs||[]).push({t:now(),pct:+t.pct||0,note})};
-function start(t){t.status='doing';t.started=now();addLog(t,'업무 시작')}
-function finish(t){t.status='done';t.pct=100;t.finished=now();t.started=t.started||t.finished;addLog(t,'완료 처리')}
-async function copy(el){
-  try{await navigator.clipboard.writeText(summary());el.textContent='복사됨 ✓';setTimeout(()=>{el.textContent='오늘 업무 요약 복사'},1800)}
-  catch(e){ui.sum=true;paint()}
-}
+const GUARD=new Set(['askDone','doDone','start','reopen','del','undo','delAlarm']);
 root.addEventListener('click',e=>{
   const el=e.target.closest('[data-act]');if(!el||!root.contains(el))return;
   const act=el.dataset.act,host=el.closest('[data-id]'),id=host?host.dataset.id:ui.id,t=id?byId(id):null;
+  if(GUARD.has(act)&&performance.now()-lastPaint<450)return; /* 화면이 바뀐 직후의 잘못된 터치 무시 */
   if(act!=='del')ui.del=false;
   switch(act){
-    case 'open':ui.sheet='detail';ui.id=id;paint();break;
-    case 'log':ui.sheet='detail';ui.id=id;ui.focus=true;paint();break;
+    case 'open':ui.sheet='detail';ui.id=id;ui.custom=false;paint();break;
+    case 'log':ui.sheet='detail';ui.id=id;ui.focus=true;ui.custom=false;paint();break;
     case 'start':if(t){start(t);save();paint()}break;
-    case 'done':if(t){finish(t);save();paint()}break;
+    case 'askDone':if(t){ui.confirm=t.id;paint()}break;
+    case 'cancelDone':ui.confirm=null;paint();break;
+    case 'doDone':if(t){ui.undo={id:t.id,prev:JSON.stringify(t)};t.status='done';t.pct=100;t.finished=now();t.started=t.started||t.finished;addLog(t,'완료 처리');
+      ui.confirm=null;ui.sheet=null;save();paint();clearTimeout(undoTimer);undoTimer=setTimeout(()=>{ui.undo=null;paint()},8000)}break;
+    case 'undo':if(ui.undo){const i=S.tasks.findIndex(x=>x.id===ui.undo.id);if(i>=0)S.tasks[i]=JSON.parse(ui.undo.prev);ui.undo=null;clearTimeout(undoTimer);save();paint()}break;
     case 'reopen':if(t){t.status='doing';t.finished=null;if(t.pct>=100)t.pct=90;addLog(t,'다시 진행');save();paint()}break;
     case 'new':ui.sheet='form';ui.id=null;paint();break;
     case 'edit':ui.sheet='form';paint();break;
     case 'back':ui.sheet='detail';paint();break;
     case 'close':ui.sheet=null;paint();break;
-    case 'overlay':if(e.target===el){ui.sheet=null;paint()}break;
+    case 'settings':ui.sheet='settings';paint();break;
+    case 'overlay':if(e.target===el){ui.sheet=null;ui.confirm=null;paint()}break;
     case 'filter':ui.f=el.dataset.f;ui.sheet=null;paint();break;
     case 'del':if(!ui.del){ui.del=true;paint()}else{S.tasks=S.tasks.filter(x=>x.id!==ui.id);ui.del=false;ui.sheet=null;save();paint()}break;
     case 'clearSamples':S.tasks=S.tasks.filter(x=>!x.sample);save();paint();break;
     case 'copy':copy(el);break;
     case 'backup':backup();break;
-    case 'doRestore':S=ui.pendingRestore;ui.pendingRestore=null;ui.confirmRestore=false;save();paint();break;
+    case 'doRestore':S=ui.pendingRestore;S.settings=Object.assign({defOn:true,defDays:1,defTime:'09:00'},S.settings||{});S.tasks.forEach(x=>{x.alarms=x.alarms||[];x.logs=x.logs||[]});ui.pendingRestore=null;ui.confirmRestore=false;save();paint();break;
     case 'cancelRestore':ui.pendingRestore=null;ui.confirmRestore=false;paint();break;
+    case 'amode':ui.custom=el.dataset.m==='custom';paint();break;
+    case 'delAlarm':if(t){t.alarms=t.alarms.filter(a=>a.id!==el.dataset.a);save();paint()}break;
+    case 'ack':if(t){const a=t.alarms.find(x=>x.id===el.dataset.a);if(a)a.ack=true;save();paint()}break;
+    case 'perm':if('Notification' in window)Notification.requestPermission().then(()=>{setupBg().then(paint);paint()});break;
+    case 'test':notify('업무 진행 노트','알림이 정상적으로 동작해요.','test').then(ok=>{if(!ok)setStatus('테스트 알림을 보내지 못했어요')});break;
   }
 });
 root.addEventListener('submit',e=>{
@@ -282,17 +441,30 @@ root.addEventListener('submit',e=>{
   if(f.id==='tf'){
     const title=g('title');if(!title)return;
     const v={title,cat:g('cat'),pri:g('pri')||'중',due:g('due'),memo:g('memo')};
-    if(ui.id&&byId(ui.id)){Object.assign(byId(ui.id),v);ui.sheet='detail'}
-    else{const t=Object.assign({id:uid(),status:'todo',pct:0,created:now(),started:null,finished:null,logs:[]},v);addLog(t,'업무 등록');
-      if(d.get('go'))start(t);S.tasks.unshift(t);ui.sheet=null;if(ui.f==='done'||ui.f==='late'||ui.f==='donetoday')ui.f='active'}
+    const old=ui.id&&byId(ui.id);
+    if(old){
+      if(old.due!==v.due&&v.due)old.alarms.forEach(a=>{if(a.rule&&!a.fired){a.at=alarmAt(v.due,a.rule.days,a.rule.time);a.fired=new Date(a.at)<=new Date();a.ack=true}});
+      Object.assign(old,v);applyDueAlarm(old,d);addLog(old,'내용 수정');ui.sheet='detail';
+    }else{const t=Object.assign({id:uid(),status:'todo',pct:0,created:now(),started:null,finished:null,logs:[],alarms:[]},v);addLog(t,'업무 등록');
+      applyDueAlarm(t,d);if(d.get('go'))start(t);S.tasks.unshift(t);ui.sheet=null;if(ui.f==='done'||ui.f==='late'||ui.f==='donetoday')ui.f='active'}
     save();paint();
   }else if(f.id==='lf'){
     const t=byId(ui.id);if(!t)return;
     const pct=Math.max(0,Math.min(100,+d.get('pct')||0)),note=g('note');
-    if(!note&&pct===(+t.pct||0))return;
+    if(!note&&pct===(+t.pct||0)){setStatus('바뀐 내용이 없어요');return}
     if(t.status==='todo'&&pct>0){t.status='doing';t.started=t.started||now()}
-    t.pct=pct;(t.logs=t.logs||[]).push({t:now(),pct,note:note||'진행률 변경'});
-    save();paint();
+    t.pct=pct;t.logs.push({t:now(),pct,note:note||'진행률 변경'});
+    save();paint();setStatus('진행 상황 저장됨');
+  }else if(f.id==='af'){
+    const t=byId(ui.id);if(!t)return;let a;
+    if(ui.custom){const at=g('at');if(!at)return;a={id:uid(),at,fired:false,ack:true}}
+    else{if(!t.due)return;const r={days:+d.get('days')||0,time:g('time')||S.settings.defTime};a={id:uid(),at:alarmAt(t.due,r.days,r.time),rule:r,fired:false,ack:true}}
+    if(new Date(a.at)<=new Date()){setStatus('이미 지난 시각이에요 — 이후 시각을 골라 주세요');return}
+    if(t.alarms.some(x=>x.at===a.at)){setStatus('같은 시각의 알림이 이미 있어요');return}
+    t.alarms.push(a);save();paint();
+    if('Notification' in window&&Notification.permission==='default'){ui.sheet='settings';paint()}
+  }else if(f.id==='sf'){
+    S.settings={defOn:!!d.get('defOn'),defDays:+d.get('defDays')||0,defTime:g('defTime')||'09:00'};save();ui.sheet=null;paint();setStatus('알림 설정 저장됨');
   }
 });
 root.addEventListener('change',e=>{if(e.target.id==='rf'&&e.target.files[0])restore(e.target.files[0])});
@@ -300,9 +472,13 @@ root.addEventListener('input',e=>{
   if(e.target.id==='q'){ui.q=e.target.value;paintList()}
   else if(e.target.name==='pct'){const o=$('#pv');if(o)o.textContent=e.target.value+'%'}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ui.sheet){ui.sheet=null;ui.del=false;paint()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(ui.sheet||ui.confirm)){ui.sheet=null;ui.confirm=null;ui.del=false;paint()}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){readFired().then(checkAlarms)}});
 paint();
-setInterval(()=>{if(!ui.sheet)paint()},60000);
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+syncCache();readFired().then(checkAlarms);
+setInterval(checkAlarms,30000);
+setInterval(()=>{if(!ui.sheet&&!ui.confirm)paint()},60000);
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').then(()=>setupBg()).catch(()=>{bgSync='사용 불가'});
+else bgSync='https 주소에서만 동작';
 }</script>
 </body></html>
